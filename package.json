@@ -1,0 +1,21 @@
+{
+  "name": "ddostesting",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Performance and load testing suite for API endpoints",
+  "main": "src/load-test.js",
+  "scripts": {
+    "test:load": "node src/load-test.js"
+  },
+  "keywords": [
+    "load-testing",
+    "benchmarking",
+    "autocannon",
+    "performance"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "autocannon": "^7.15.0"
+  }
+}
